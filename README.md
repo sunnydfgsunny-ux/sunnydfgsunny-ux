@@ -20,4 +20,4 @@
 Python | Verilog | FPGA | VLSI | Cryptography
 
 ### Connect with me
-GitHub: @YOUR_USERNAME
+GitHub: @sunnydfgsunny-ux
