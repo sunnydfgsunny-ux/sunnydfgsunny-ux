@@ -1,16 +1,23 @@
-## Hi there 👋
+ 
+# Hi, I'm Sunny 👋
 
-<!--
-**sunnydfgsunny-ux/sunnydfgsunny-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics & Communication Engineering | Cryptographic Hardware Engineering
 
-Here are some ideas to get you started:
+- 🔐 Exploring Cryptography and Hardware Security
+- ⚡ Learning FPGA Design and VLSI
+- 💻 Working on ChaCha20 Encryption & Decryption
+- 🔬 Interested in Quantum Communication
+- 🛠️ Tools: Python, Verilog, Vivado, Cadence
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Project
+**ChaCha20 Cryptographic Hardware Implementation**
+- Algorithm implementation
+- Encryption and decryption analysis
+- Performance and timing analysis
+- FPGA implementation exploration
+
+### Skills
+Python | Verilog | FPGA | VLSI | Cryptography
+
+### Connect with me
+GitHub: @YOUR_USERNAME
